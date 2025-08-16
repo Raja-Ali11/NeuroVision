@@ -1,0 +1,172 @@
+/* Reset margin/padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Section wrapper */
+.hero-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Navbar styling */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  border-radius: 0px;
+  padding: 15px 0;
+  backdrop-filter: blur(10px) saturate(150%);
+  -webkit-backdrop-filter: blur(10px) saturate(150%); /* Safari fix */
+  background: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for glass edge */
+  z-index: 100;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.navbar li {
+  font-weight: 500;
+  cursor: pointer;
+  background: #031338;
+  background: linear-gradient(90deg, rgb(186, 209, 255) 0%, rgb(236, 236, 245) 37%, rgb(245, 246, 247) 100%);
+  -webkit-background-clip: text;  /* Background ko sirf text ke andar clip karega */
+  -webkit-text-fill-color: transparent; /* Text ka color transparent hoga */
+}
+
+
+
+/* Hero image container */
+.hero-image {
+  width: 100%;
+  overflow: hidden;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px; /* space for navbar */
+  color: white;
+  position: relative;
+  text-align: center;
+background: #000003;
+background: linear-gradient(90deg, rgba(0, 0, 3, 1) 19%, rgba(0, 4, 17, 1) 28%, rgba(0, 0, 0, 1) 44%, rgba(0, 5, 17, 1) 71%, rgba(0, 4, 17, 1) 75%, rgba(0, 0, 3, 1) 79%);
+}
+
+
+.herotext{
+  height:70px;
+  width:120%;
+  display:flex;
+  flex-wrap: wrap;
+/*background: #000003;
+background: linear-gradient(90deg, rgba(0, 0, 3, 1) 0%, rgba(5, 5, 28, 1) 27%, rgba(0, 0, 0, 1) 55%, rgba(5, 5, 28, 1) 78%, rgba(0, 0, 3, 1) 100%);*/
+ 
+}
+/* Hero text styling */
+.hero-text h1 {
+  font-size: 4rem;
+  margin-bottom: 380px;
+  
+  /* Desktop spacing from image */
+background: linear-gradient(90deg, #1e3a8a, #3b82f6); /* navy blue gradient */
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-move 5s linear infinite, glow 1.5s ease-in-out infinite alternate;
+  text-shadow:
+    0 0 2px #1e3a8a,
+    0 0 4px #1e3a8a,
+    0 0 6px #3b82f6,
+    0 0 10px #3b82f6;
+}
+
+/* Gradient animation */
+@keyframes gradient-move {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Glow pulsate animation (sharp) */
+@keyframes glow {
+  0% {
+    text-shadow:
+      0 0 2px #1e3a8a,
+      0 0 4px #1e3a8a,
+      0 0 6px #3b82f6,
+      0 0 10px #3b82f6;
+  }
+  100% {
+    text-shadow:
+      0 0 3px #1e3a8a,
+      0 0 5px #1e3a8a,
+      0 0 7px #3b82f6,
+      0 0 12px #3b82f6;
+  }
+}
+
+
+
+
+/* Bottom image */
+.centre {
+  width: 100vw;
+  height: 420px; /* Desktop height */
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  bottom: 0;
+  left: 25;
+   border-top-left-radius: 20px;   /* Top-left corner */
+  border-top-right-radius: 20px;  /* Top-right corner */
+}
+
+
+/* Tablet */
+@media (max-width: 768px) {
+  .navbar ul {
+    gap: 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 220px; /* Adjust for tablet */
+  }
+
+  .hero-text h3 {
+    font-size: 1.2rem;
+  }
+
+  .centre {
+    height: 350px; /* Tablet image height */
+    width:100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 2rem;
+    margin-bottom: 170px; /* Adjust for mobile */
+  }
+
+  .hero-text h3 {
+    font-size: 1rem;
+  }
+
+  .centre {
+    height: 350px; /* Mobile image height */
+    width:100%;
+  }
+}

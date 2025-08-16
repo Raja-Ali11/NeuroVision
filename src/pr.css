@@ -1,0 +1,138 @@
+.price-section{
+height:100vh;
+background: #01020d;
+background: linear-gradient(0deg, rgba(1, 2, 13, 1) 28%, rgba(15, 19, 71, 1) 64%, rgba(23, 28, 92, 1) 96%);
+}
+
+
+.price-section {
+  text-align: center;
+  padding: 60px 20px;
+  
+}
+
+.price-heading {
+  font-size: 2.9rem;
+  margin-bottom: 20px;
+  color:#ccc
+}
+
+.price-subtext {
+  font-size: 29px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.glass-name {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #1596ff;
+}
+
+.glass-image-container {
+  position: relative;
+   
+}
+
+.glass-img {
+  width: 800px; /* increased width */
+  height: 520px; /* keep aspect ratio */
+  max-width: 90vw;
+  border-radius: 0; /* removed border */
+  border-top-left-radius: 35px;
+  border-top-right-radius: 35px;
+}
+.glass-des{
+  font-size:20px;
+  margin-bottom: 10px;
+  color: #1596ff;
+}
+
+.price-tag {
+  position: absolute;
+  top:15px;
+  right: 170px;
+  background: #6da4f1;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.toggle-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color:  #156bff;
+  border:3px solid rgb(0, 0, 198);
+  color:#ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-btn:hover {
+  box-shadow: #156bff;
+  background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 51%, rgba(25, 110, 255, 1) 100%);
+}
+.footer{
+  height:100px;
+  width:100vw;
+  background-color: #6da4f1;
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+  .price-heading {
+    font-size: 2rem;
+  }
+  .glass-des{
+  font-size:16px;
+}
+  .price-subtext{
+    font-size: 20px;
+  }
+  .glass-img {
+    width: 620px;
+  }
+}
+
+@media (max-width: 768px) {
+  .price-heading {
+    font-size: 1.8rem;
+  }
+  .glass-name {
+    font-size: 1.2rem;
+  }
+    .price-subtext{
+    font-size: 15px;
+  }
+    .glass-des{
+  font-size:14px;
+}
+  .glass-img {
+    width: 460px;
+  }
+  .price-tag {
+    font-size: 0.9rem;
+    padding: 4px 10px;
+  }
+}
+
+@media(max-width: 480px){
+   .price-heading {
+    font-size: 1.5rem;
+  }
+  .glass-name {
+    font-size: 1.1rem;
+  }
+  .glass-img {
+    width: 360px;
+  }
+  .price-tag {
+    font-size: 0.9rem;
+    padding: 4px 10px;
+  }
+}
